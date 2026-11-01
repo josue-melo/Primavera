@@ -1,7 +1,8 @@
-import backend
-from backend import transcrever
+import customtkinter as ctk
 
-audio = "Audio-teste.mp3"
-entrega = "texto.txt"
-idioma = "pt"
-transcrever(audio, entrega, idioma)
+from ui.window import PrimaveraWindow
+
+ctk.set_appearance_mode("light")
+
+app = PrimaveraWindow()
+app.mainloop()
