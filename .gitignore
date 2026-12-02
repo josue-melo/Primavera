@@ -1,1 +1,11 @@
 .idea/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+*.mp3
+build/
+dist/
+*.spec
